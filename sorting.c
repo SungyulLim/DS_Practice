@@ -18,19 +18,14 @@ void sort(int list[], int n) {
 }
 
 int main() {
-    int n;
-    printf("Enter the number of elements: ");
-    scanf("%d", &n);
-    int list[n];
-    printf("Enter %d elements: ", n);
-    for (int i = 0; i < n; i++) {
-        scanf("%d", &list[i]);
+    int aList[] = {0, 3, 1, 5, 7, 9, 2};
+    
+    sort(aList, 7);
+    
+    for(int i= 0;i< 7; i++){
+        printf("%d", aList[i]);
+
     }
-    sort(list, n);
-    printf("Sorted array: ");
-    for (int i = 0; i < n; i++) {
-        printf("%d ", list[i]);
-    }
-    printf("\n");
+    
     return 0;
 }
